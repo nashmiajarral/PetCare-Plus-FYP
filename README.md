@@ -1,7 +1,6 @@
-# 🐾 PetCare+
+# 🐾 PetCare+ | AI-Powered Pet Healthcare Platform
 
-A full-stack **Veterinary Telemedicine & Pet Management Platform** built with Flutter (Web) and Node.js. PetCare+ connects pet owners with professional veterinarians through real-time chat and video consultations.
-
+PetCare+ is an AI-powered pet healthcare platform developed as a Final Year Project. It enables pet owners to connect with veterinary doctors through appointment booking, real-time chat, video consultation, AI-assisted pet health support, and an integrated marketplace.
 ---
 
 ## ✨ Features
@@ -21,10 +20,29 @@ A full-stack **Veterinary Telemedicine & Pet Management Platform** built with Fl
 - 📹 Start and receive video calls
 - 📊 Manage availability and specialization profile
 
+### 👨‍💼 Admin
+
+- Manage users
+- Manage doctors
+- Approve doctor registrations
+- Manage products
+- Manage appointments
+- Monitor system activities
+
 ### 🔐 Authentication & Security
 - JWT-based authentication
 - Role-based access control (Client / Doctor / Admin)
 - Agora RTC token-based secure video calling
+
+---
+
+## 🎯 Objectives
+
+- Digitalize pet healthcare services.
+- Connect pet owners with professional veterinarians.
+- Provide AI-assisted pet health guidance.
+- Enable secure online consultations.
+- Improve accessibility of veterinary care.
 
 ---
 
@@ -40,7 +58,7 @@ A full-stack **Veterinary Telemedicine & Pet Management Platform** built with Fl
 | **Auth** | JSON Web Tokens (JWT) |
 | **File Storage** | Local uploads (Multer) |
 | **Email** | Nodemailer (Gmail SMTP) |
-
+| **AI** | Python, FastAPI, ChromaDB, Sentence Transformers |
 ---
 
 ## 📁 Project Structure
@@ -201,9 +219,11 @@ Open the generated `https://` URL on your phone.
 
 ---
 
-## 📸 Screenshots
+## 👨‍💻 Team Members
 
-> _Add screenshots here_
+- Nashmia Imtiaz
+- Muhammad Furqan Abdullah
+- Muhammad Faran Baig
 
 ---
 
@@ -215,4 +235,4 @@ Pull requests are welcome. For major changes, please open an issue first.
 
 ## 📄 License
 
-This project is for academic/educational purposes.
+This project was developed for educational purposes as a Final Year Project.
